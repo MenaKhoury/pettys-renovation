@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petty's Renovation LLC | Home Remodeling & Repair | Columbus, MS</title>
+  <meta name="description" content="Petty's Renovation LLC offers professional home remodeling, bathroom renovations, carpentry, flooring, and handyman services in Columbus, MS and surrounding areas. 5-star rated. Call (614) 596-1260." />
+  <meta name="keywords" content="home renovation Columbus MS, bathroom remodel Columbus Mississippi, handyman Columbus MS, carpentry Columbus MS, flooring contractor Columbus MS, general contractor Columbus Mississippi" />
+  <meta property="og:title" content="Petty's Renovation LLC | Columbus, MS" />
+  <meta property="og:description" content="Professional home remodeling & repair in Columbus, MS. Bathrooms, flooring, carpentry, and more. 5-star rated." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://pettysrenovation.com" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Petty's Renovation LLC",
+    "description": "Professional home remodeling, bathroom renovation, carpentry, flooring, and handyman services in Columbus, MS.",
+    "telephone": "+1-614-596-1260",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1519 Gardner Blvd",
+      "addressLocality": "Columbus",
+      "addressRegion": "MS",
+      "postalCode": "39702",
+      "addressCountry": "US"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Columbus, Mississippi and surrounding areas"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "12"
+    },
+    "openingHours": ["Mo-Fr 07:00-18:00", "Sa 07:00-16:00"],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1a2b3c;
+      --navy-light: #243650;
+      --gold: #c9922a;
+      --gold-light: #e5b45a;
+      --cream: #f8f4ef;
+      --gray: #6b7280;
+      --light: #f1ede8;
+      --white: #ffffff;
+      --text: #1c1c1c;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Georgia', serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: var(--navy);
+      z-index: 100;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-logo {
+      color: var(--white);
+      font-size: 1.1rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+    .nav-logo span { color: var(--gold-light); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--white) !important;
+      padding: 8px 18px;
+      border-radius: 3px;
+      font-weight: bold !important;
+    }
+    .nav-cta:hover { background: var(--gold-light); color: var(--navy) !important; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      padding: 80px 5% 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--navy-light) 0%, #0e1a28 100%);
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+    }
+
+    .hero-eyebrow {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold-light);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--gold-light);
+    }
+
+    .hero-sub {
+      font-family: 'Arial', sans-serif;
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.72);
+      margin-bottom: 2rem;
+      max-width: 480px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-family: 'Arial', sans-serif;
+      font-weight: bold;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--gold-light); color: var(--navy); }
+
+    .btn-outline {
+      border: 1.5px solid rgba(255,255,255,0.4);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      transition: all 0.2s;
+      display: inline-block;
+    }
+    .btn-outline:hover { border-color: var(--gold-light); color: var(--gold-light); }
+
+    .hero-badges {
+      display: flex;
+      gap: 2rem;
+      margin-top: 2.8rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: rgba(255,255,255,0.65);
+      font-family: 'Arial', sans-serif;
+      font-size: 0.82rem;
+    }
+    .badge-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* SECTION BASE */
+    section { padding: 80px 5%; }
+
+    .section-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .section-sub {
+      font-family: 'Arial', sans-serif;
+      color: var(--gray);
+      font-size: 1rem;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* SERVICES */
+    #services { background: var(--cream); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 4px;
+      border-left: 4px solid var(--gold);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .service-icon {
+      width: 44px; height: 44px;
+      background: var(--navy);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+      font-size: 1.3rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.9rem;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .nav-links { display: none; }
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .stat {
+      border-top: 3px solid var(--gold);
+      padding-top: 1rem;
+    }
+
+    .stat-num {
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--navy);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.82rem;
+      color: var(--gray);
+      margin-top: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .about-visual {
+      background: var(--navy);
+      border-radius: 6px;
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .about-promise {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .promise-num {
+      width: 32px; height: 32px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.78rem;
+      font-weight: bold;
+      color: var(--white);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .promise-text h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .promise-text p {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.5;
+    }
+
+    /* REVIEWS */
+    #reviews { background: var(--navy); }
+    #reviews .section-title { color: var(--white); }
+    #reviews .section-label { color: var(--gold-light); }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .review-card {
+      background: var(--navy-light);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 4px;
+      padding: 1.8rem;
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 1rem;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+      font-style: italic;
+    }
+
+    .reviewer {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.82rem;
+      color: var(--gold-light);
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* CONTACT */
+    #contact { background: var(--cream); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    .contact-info h3 {
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-icon {
+      width: 40px; height: 40px;
+      background: var(--navy);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item-text span {
+      display: block;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gray);
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-item-text strong {
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .contact-form {
+      background: var(--white);
+      padding: 2.5rem;
+      border-radius: 4px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .contact-form h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 500px) {
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    .form-group { margin-bottom: 1rem; }
+
+    .form-group label {
+      display: block;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--gray);
+      margin-bottom: 0.4rem;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      border: 1.5px solid #e5e0da;
+      border-radius: 3px;
+      padding: 10px 14px;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group textarea { min-height: 120px; resize: vertical; }
+
+    .form-submit {
+      width: 100%;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      padding: 14px;
+      border-radius: 3px;
+      font-family: 'Arial', sans-serif;
+      font-weight: bold;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background 0.2s;
+      margin-top: 0.5rem;
+    }
+    .form-submit:hover { background: var(--gold); }
+
+    /* FOOTER */
+    footer {
+      background: #0e1a28;
+      padding: 40px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: bold;
+    }
+    .footer-logo span { color: var(--gold-light); }
+
+    .footer-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.82rem;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold-light); }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Petty's <span>Renovation</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Free Estimate</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Columbus, MS · Licensed & Insured</p>
+    <h1>Your Home,<br /><em>Done Right.</em></h1>
+    <p class="hero-sub">From bathroom remodels to custom carpentry, Petty's Renovation delivers quality craftsmanship with honest pricing — every time.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Get a Free Estimate</a>
+      <a href="tel:6145961260" class="btn-outline">Call (614) 596-1260</a>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><div class="badge-dot"></div>5-Star Rated on Google</div>
+      <div class="badge"><div class="badge-dot"></div>Prompt & Reliable</div>
+      <div class="badge"><div class="badge-dot"></div>Serving Columbus & Surrounding Areas</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <p class="section-label">What We Do</p>
+  <h2 class="section-title">Complete Home Renovation Services</h2>
+  <p class="section-sub">From small repairs to full remodels, we handle it all with skill and care. No job too big or too small.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🛁</div>
+      <h3>Bathroom Remodels</h3>
+      <p>Full bathroom renovations including walk-in showers, vanities, tile work, and accessibility upgrades. We handle everything from demo to finish.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🪚</div>
+      <h3>Carpentry & Woodwork</h3>
+      <p>Custom door installations, framing, trim work, decks, fences, and structural carpentry done with precision and attention to detail.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Kitchen Remodels</h3>
+      <p>Transform your kitchen with cabinet installation, countertop upgrades, backsplash, and full kitchen makeovers on your budget and timeline.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🪵</div>
+      <h3>Flooring</h3>
+      <p>Hardwood, laminate, vinyl, and tile flooring installation and repair. We'll get your floors looking new and lasting for years.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">♿</div>
+      <h3>Accessibility Modifications</h3>
+      <p>Handicap ramps, grab bars, widened doorways, and other home modifications to make your home safer and more accessible.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>General Repairs & Handyman</h3>
+      <p>Drywall repair, door fixes, wall patching, general maintenance, and any repair work your home needs — done right the first time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div>
+      <p class="section-label">About Petty's Renovation</p>
+      <h2 class="section-title">Columbus's Trusted Renovation Contractor</h2>
+      <p class="section-sub">We built Petty's Renovation on a simple idea: every homeowner deserves reliable, honest service at a fair price. When you call us, we show up — same day when possible — and we don't leave until the job is done right.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <div class="stat-num">5.0★</div>
+          <div class="stat-label">Google Rating</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Five-Star Reviews</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">Same</div>
+          <div class="stat-label">Day Response</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">MS</div>
+          <div class="stat-label">Columbus & Beyond</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-visual">
+      <div class="about-promise">
+        <div class="promise-num">1</div>
+        <div class="promise-text">
+          <h4>Honest Pricing</h4>
+          <p>We give you an itemized estimate upfront — no surprise charges, no upselling you on things you don't need.</p>
+        </div>
+      </div>
+      <div class="about-promise">
+        <div class="promise-num">2</div>
+        <div class="promise-text">
+          <h4>We Show Up When We Say</h4>
+          <p>Reliability is rare in this industry. We answer the phone, arrive on time, and keep you informed throughout the project.</p>
+        </div>
+      </div>
+      <div class="about-promise">
+        <div class="promise-num">3</div>
+        <div class="promise-text">
+          <h4>Clean, Quality Work</h4>
+          <p>We treat your home like it's ours. Every job is completed with care — and we clean up completely before we leave.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <p class="section-label">Customer Reviews</p>
+  <h2 class="section-title">What Columbus Homeowners Are Saying</h2>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Mr. Petty responded quickly, showed up the same day, and immediately got to work. The repair is clean, professional, and we couldn't be more pleased with the results."</p>
+      <div class="reviewer">— Columbus, MS Homeowner</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"From getting an itemized bid quickly, finishing on time to meet deadlines, and offering solutions when problems come up — Mr. Petty is the definition of professional."</p>
+      <div class="reviewer">— HomeAdvisor Review</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"He's also reliable and honest — didn't try to have me break the bank on things that could be repaired. That's so hard to find these days. Will be using him for a flooring project soon."</p>
+      <div class="reviewer">— Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"I needed a handicap ramp built quickly. Mr. Petty answered, came out, and built exactly what we needed. He was a blessing — would recommend to absolutely anyone."</p>
+      <div class="reviewer">— Columbus, MS Homeowner</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Mr. Petty was prompt and professional. He communicated throughout the entire job and it didn't take long either. I am very pleased with his work. Highly recommend."</p>
+      <div class="reviewer">— Google Review</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Our bathroom remodel came out absolutely beautiful. Very professional, meticulous, and they never left a mess. We couldn't be happier with the entire experience."</p>
+      <div class="reviewer">— Columbus, MS Homeowner</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label">Get In Touch</p>
+  <h2 class="section-title">Request Your Free Estimate</h2>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Let's Talk About Your Project</h3>
+      <p class="section-sub" style="margin-bottom: 2rem;">Whether it's a quick repair or a full renovation, we'd love to hear what you have in mind. We'll get back to you fast with an honest, itemized quote.</p>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-item-text">
+          <span>Phone</span>
+          <strong><a href="tel:6145961260" style="color: var(--navy); text-decoration: none;">(614) 596-1260</a></strong>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-item-text">
+          <span>Location</span>
+          <strong>Columbus, MS & Surrounding Areas</strong>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div class="contact-item-text">
+          <span>Hours</span>
+          <strong>Mon–Fri 7am–6pm · Sat 7am–4pm</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3>Free Estimate Request</h3>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" name="first_name" placeholder="John" required />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" name="last_name" placeholder="Smith" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="(601) 555-0100" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@email.com" />
+        </div>
+
+        <div class="form-group">
+          <label>Type of Project</label>
+          <select name="project_type">
+            <option value="">Select a service...</option>
+            <option>Bathroom Remodel</option>
+            <option>Kitchen Remodel</option>
+            <option>Carpentry / Woodwork</option>
+            <option>Flooring</option>
+            <option>Accessibility Modification</option>
+            <option>General Repair / Handyman</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Tell Us About Your Project</label>
+          <textarea name="message" placeholder="Describe your project and we'll get back to you with a free estimate..."></textarea>
+        </div>
+
+        <button type="submit" class="form-submit">Send My Request →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Petty's <span>Renovation</span> LLC</div>
+  <div class="footer-text">© 2025 Petty's Renovation LLC · Columbus, MS · (614) 596-1260</div>
+  <ul class="footer-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
